@@ -44,10 +44,10 @@ const UI = {
 const EDU = {
   ued:     { school: ["香港教育大学", "The Education University of Hong Kong"],
              major:  ["学习科学 · 理学硕士", "MSc in Learning Sciences"],
-             time:   ["2026 级 在读", "Enrolled 2026 · In progress"] },
+             time:   ["2026.9 - 至今", "Sep 2026 – Present"] },
   neusoft: { school: ["广东东软学院", "Neusoft Institute Guangdong"],
              major:  ["计算机科学与技术 · 工学学士", "BEng in Computer Science and Technology"],
-             time:   ["2025 届", "Class of 2025"] },
+             time:   ["2022.9 - 2026.6", "Sep 2022 – Jun 2026"] },
 };
 
 const HONORS = [
